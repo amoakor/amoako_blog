@@ -7,28 +7,43 @@ about:
 ::: {style="text-align: left;"}
 ### **Peer Review Journal Article Publications**
 
--   Enos, J.Y., **Amoako, R.D.**, Doku, I.K. (2021). Utilization, Predictors and Gaps in the Continuum of Care for Maternal and Newborn Health in Ghana (2021). *International Journal of Maternal and Child Health and AIDS (IJMA)*, 10(1);98-108. <https://doi.org/10.21106/ijma.425>
--   **Amoako, R. D**. ., Doku , I. K. ., & Enos , J. Y. . (2020). Predictors of Antenatal Care Utilization in the East Akim Municipality of Ghana. *International Journal of Sciences: Basic and Applied Research (IJSBAR)*, 54(3), 42–58. Retrieved from <https://www.gssrr.org/index.php/JournalOfBasicAndApplied/article/view/11826>
+- **Amoako, R. D.** (2026). Toward a comprehensive culturally responsive evaluation framework for rural Appalachian school mental health programs. *Journal of Appalachian Studies, 32*(2), 194–227. [https://doi.org/10.5406/23288612.32.2.04](https://doi.org/10.5406/23288612.32.2.04?utm_source=chatgpt.com)
+- **Amoako, R. D**., & Morrow, J. A. (2025). Development and Initial Validation of the Comprehensive AI Integration Readiness Survey (CAIIRS). *International Journal of Teaching and Learning in Higher Education*, 36 (1), Article 11. DOI: <https://doi.org/10.7771/1812-9129.1064>
+- Enos, J.Y., **Amoako, R.D.**, Doku, I.K. (2021). Utilization, Predictors and Gaps in the Continuum of Care for Maternal and Newborn Health in Ghana (2021). *International Journal of Maternal and Child Health and AIDS (IJMA)*, 10(1);98-108. <https://doi.org/10.21106/ijma.425>
+- **Amoako, R. D**. ., Doku , I. K. ., & Enos , J. Y. . (2020). Predictors of Antenatal Care Utilization in the East Akim Municipality of Ghana. *International Journal of Sciences: Basic and Applied Research (IJSBAR)*, 54(3), 42–58. Retrieved from <https://www.gssrr.org/index.php/JournalOfBasicAndApplied/article/view/11826>
 
 ### **Published Book Chapters**
 
--   **Amoako, R. D. (2024)**. Discussion of Artificial Intelligence Innovations and Challenges for Paramedicine. IntechOpen. <http://doi.org/10.5772/intechopen.115530>
--   Enos, J. Y., **Amoako, R.D**., Enos, S.K., Hayford, B. & Tette, M.E. “Perspective Chapter: Challenges to Postnatal Care in Sub-Saharan Africa – A Review” in Connell, T. (Ed.). (2024). Contemporary Challenges in Postnatal Care. Intech Open. <http://doi.org/10.5772/intechopen.113846>
+- **Amoako, R. D. (2024)**. Discussion of Artificial Intelligence Innovations and Challenges for Paramedicine. IntechOpen. <http://doi.org/10.5772/intechopen.115530>
+- Enos, J. Y., **Amoako, R.D**., Enos, S.K., Hayford, B. & Tette, M.E. “Perspective Chapter: Challenges to Postnatal Care in Sub-Saharan Africa – A Review” in Connell, T. (Ed.). (2024). Contemporary Challenges in Postnatal Care. Intech Open. <http://doi.org/10.5772/intechopen.113846>
 
 ### **Preprints**
 
--   **Amoako, R. D.** Spatial Analysis of Fire Incidents and Urban Vulnerabilities in the Accra Metropolis of Ghana. <https://www.researchsquare.com/article/rs-5285054/v1>
+- **Amoako, R. D.** Spatial Analysis of Fire Incidents and Urban Vulnerabilities in the Accra Metropolis of Ghana. <https://www.researchsquare.com/article/rs-5285054/v1>
 
 ### **Blog Posts**
 
--   My Journey in Writing a Bibliometric Analysis Paper (June 2025). In the MADBlog, ESM program, University of Tennessee, Knoxville. <https://cehhs.utk.edu/elps/my-journey-in-writing-a-bibliometric-analysis-paper/>
--   Finding Your People: The Importance of Mentorship and Networking Early On (2024). In the MADBlog, ESM program, University of Tennessee, Knoxville. <https://cehhs.utk.edu/elps/finding-your-people-the-importance-of-mentorship-and-networking-early-on/>
--   Evaluation in the era of Emerging Technologies. MAD with Methods and Measures (2023). In the MADBlog, ESM program. University of Tennessee, Knoxville. <https://elps.utk.edu/2023/11/15/evaluation-in-the-age-of-emerging-technologies/>
+- My Journey in Writing a Bibliometric Analysis Paper (June 2025). In the MADBlog, ESM program, University of Tennessee, Knoxville. <https://cehhs.utk.edu/elps/my-journey-in-writing-a-bibliometric-analysis-paper/>
+- Amoako, R. D. (2024, December 15). *Emerging research methodologies in the age of artificial intelligence and big data*. MADBlog, ESM Program, University of Tennessee, Knoxville. <https://cehhs.utk.edu/elps/emerging-research-methodologies-in-the-age-of-artificial-intelligence-and-big-data/>
+- Finding Your People: The Importance of Mentorship and Networking Early On (2024). In the MADBlog, ESM program, University of Tennessee, Knoxville. <https://cehhs.utk.edu/elps/finding-your-people-the-importance-of-mentorship-and-networking-early-on/>
+- Evaluation in the era of Emerging Technologies. MAD with Methods and Measures (2023). In the MADBlog, ESM program. University of Tennessee, Knoxville. <https://elps.utk.edu/2023/11/15/evaluation-in-the-age-of-emerging-technologies/>
 
 ### **Manuscripts Under Review**
 
--   **Amoako, R. D** & Morrow, J. A. A Systematic Review of Instruments and Frameworks for Measuring Faculty AI Integration Knowledge, Attitudes, and Behaviors in Higher Education. Submitted to the *International Journal of Artificial Intelligence in Education (IJAIED)*
--   **Amoako, R. D.** & Morrow, J. A. Development and Initial Validation of the Comprehensive AI Integration Readiness Survey. Submitted to the *International Journal of Teaching and Learning in Higher Education (IJTLHE)*.
--   **Amoako, R. D.** Towards a Culturally Responsive Evaluation Framework for Rural Appalachian School Mental Health Programs. Submitted to the *Journal of Appalachian Studies*.
--   Zahra, F.T., **Amoako, R. D.** Artificial Intelligence in Higher Education: A Systematic Review of Applications, Perceptions, and Ethical Considerations. Submitted to the *International Journal of Artificial Intelligence in Education*.
+- **Amoako, R. D** & Morrow, J. A. A Systematic Review of Instruments and Frameworks for Measuring Faculty AI Integration Knowledge, Attitudes, and Behaviors in Higher Education. Submitted to the *International Journal of Artificial Intelligence in Higher Education*
+- **Amoako**, **R.D**., Rocconi, L.M., & Morrow, J.A. Factors Influencing Educators’ Readiness to Integrate AI into Teaching and Learning in Higher Education. Submitted to *Social Sciences & Humanities Open*.
+- Kodithuwakku, D., & **Amoako, R.D**. AI Preparedness and Innovation Outcomes: A Spatial Econometric Analysis of Cross-Country Effects. Submitted to *Research Policy*.
+- Zahra, F.T., Chowdury, S., **Amoako, R. D.,** Jin G. Artificial Intelligence in Higher Education: A Scoping Review of Applications, Perceptions, Learning Outcomes, Challenges, and Equity. Submitted to the Journal of Computing in Higher Educatio*n (JCHE)*.
+
+### **Manuscripts in Progress**
+
+- Data Visualization and Communication in Evaluation: A Bibliometric Analysis. Author: **Amoako, R. D**.
+
+- Defining the Emerging Evaluator: A Survey of Practitioners’ Perceptions on Criteria, Competencies, and Skills (**Amoako, R.D**.; Collaborators: Young, M.A., Workings, J., Morrow, J.A., Rocconi, L.M.)
+
+- Higher Education Faculty’s Understanding, Perceptions, and Use of Artificial Intelligence in their Classrooms: A Thematic Analysis. Authors: Morrow, J.A., **Amoako**, R.D., & Jacobs, C.
+
+- Diagnostic Review of the Monitoring and Evaluation System of the National Malaria Control Program (NMCP) of Ghana. Author: **Amoako, R. D.**
+
+- Spatial Analysis of Acute Respiratory Infections in Proximity to Limestone Quarries in the Eastern Region, Ghana. Author: **Amoako, R. D**.
 :::

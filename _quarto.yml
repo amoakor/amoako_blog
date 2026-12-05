@@ -3,9 +3,9 @@ project:
   output-dir: docs
 
 website:
-  title: "RD Amoako"
+  title: "RD Amoako, PhD"
   site-url: https://www.rd-amoako.com
-  description: "This is RD Amoako's personal Blog."
+  description: "This is Dr. RD Amoako's Porfolio Website."
   navbar:
     left:
       - text: "Home"

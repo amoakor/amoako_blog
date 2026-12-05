@@ -15,8 +15,12 @@ title-block-banner: true
 
 [![](images/head.jpg){width="224"}](https://hihello.me/p/0d856d87-1815-4d3c-b92d-ad2867db52ed)
 
-## **Richard D. Amoako**
+## **Richard D. Amoako, PhD**
 
-*PhD\| Researcher \| Evaluation Specialist \| AI Enthusiast \| Data Scientist \| Author*
+*Research and Evaluation Scientist \| Data Scientist \| Author \| AI Enthusiast*
 
-Email: contact\@rd-amoako.com
+Affilliation: Nexllege LLC - [https://www.nexllege.com](https://www.nexllege.com/)
+
+Join Sparkif (Ideas sharing and Collaboration Platform) - [https://www.sparkif.com](https://www.sparkif.com/)
+
+Email: ramoako\@rd-amoako.com

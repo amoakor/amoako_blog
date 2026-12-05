@@ -15,6 +15,9 @@ about:
     - icon: researchgate
       text: ResearchGate
       href: https://www.researchgate.net/profile/Richard-Amoako/research
+    - icon: nexllege
+      text: Nexllege LLC
+      href: https://www.nexllege.com/about#leader
 ---
 
 ![](about_files/about.jpg){width="440"}
@@ -45,4 +48,4 @@ Improving educational and health outcomes for all students
 
 Geographic information systems (GIS) in education & Health
 
-[**MY CV**](assets/RD_Amoako.pdf){target="_blank"}
+[**MY CV**](assets/RD_Amoako_CV.pdf){target="_blank"}
